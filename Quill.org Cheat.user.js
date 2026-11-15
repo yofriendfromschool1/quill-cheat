@@ -3,7 +3,7 @@
 // @namespace    https://github.com/yofriendfromschool1/quill-cheat
 // @version      2.0.0
 // @description  Answers, auto-pilot and always-active focus spoofing for every Quill.org tool: Connect, Grammar, Proofreader, Diagnostic, Reading for Evidence, Lessons and more.
-// @author       Potassium_
+// @author       yofriendfromschool1
 // @match        https://quill.org/*
 // @match        https://www.quill.org/*
 // @match        https://*.quill.org/*
