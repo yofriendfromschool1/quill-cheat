@@ -10,7 +10,7 @@
 A fast, cross-browser userscript for Quill.org. It shows the best known answer for the question you're on, can paste and submit it for you, and can auto-pilot a whole activity from start to finish.
 
 > **Note:** this only works because Quill publishes its lesson and answer data in its own public API. Quill can change that API at any time. This project is for educational/personal use; use it responsibly and follow your school's rules.
-
+> Also if its auto captializing disable the Quill.org QoL Auto-focus & Enter to Next script
 # Features
 
 - **Live answers** — best answer(s) for the current question, sorted by Quill's own usage counts.
